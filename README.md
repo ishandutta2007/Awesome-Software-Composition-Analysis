@@ -50,6 +50,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Anchore](https://anchore.com/)** | Container and SBOM-centric platform providing vulnerability scanning and continuous monitoring. | Paid (Custom) | N/A | ~$20M Funding |
 | **[Phylum](https://www.phylum.io/)** | Software supply-chain risk platform specializing in malicious package detection. | Freemium (Custom) | Community Edition available | ~$15M Funding |
 | **[Debricked](https://debricked.com/)** | SCA platform focused on dependency risk, license compliance, and remediation guidance. | Freemium (Custom) | Up to 50 contributors | Acquired by OpenText |
+| **[Molosk](https://molosk.com)** | Dependency reputation score (0-100), 3D dependency map, local scanner with 84 rules, and GitHub PR checks for software supply-chain security. | Freemium | Free account available | N/A |
 
 ---
 
