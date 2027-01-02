@@ -72,6 +72,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[OpenSCA](https://github.com/XmirrorSecurity/OpenSCA-cli)** | Open-source SCA engine for detecting third-party component vulnerabilities and license risks. | [![GitHub stars](https://img.shields.io/github/stars/XmirrorSecurity/OpenSCA-cli?style=social&color=white)](https://github.com/XmirrorSecurity/OpenSCA-cli/stargazers) |
 | **[dep-scan](https://github.com/owasp-dep-scan/dep-scan)** | Security audit tool for project dependencies based on known vulnerabilities and advisories. | [![GitHub stars](https://img.shields.io/github/stars/owasp-dep-scan/dep-scan?style=social&color=white)](https://github.com/owasp-dep-scan/dep-scan/stargazers) |
 | **[bomber](https://github.com/devops-kung-fu/bomber)** | Lightweight tool that scans SBOMs for vulnerabilities using multiple data sources. | [![GitHub stars](https://img.shields.io/github/stars/devops-kung-fu/bomber?style=social&color=white)](https://github.com/devops-kung-fu/bomber/stargazers) |
+| **[Dependency Radar](https://github.com/phil-on1407/dependency-radar)** | Local-first SCA scanner for npm and Cargo lockfiles that traces vulnerable dependencies to the direct package that introduced them. | [![GitHub stars](https://img.shields.io/github/stars/phil-on1407/dependency-radar?style=social&color=white)](https://github.com/phil-on1407/dependency-radar/stargazers) |
 
 ---
 
